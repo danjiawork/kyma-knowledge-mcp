@@ -22,7 +22,7 @@ jobs:
       contents: read
     steps:
       - name: Check if all checks passed
-        uses: wechuli/allcheckspassed@75ae00c277345fbdc0e9a09e5fe5cf2b22fa0de4 # v2.3.0
+        uses: wechuli/allcheckspassed@1defaa78fc8365a35c4ecaae02310f19f5fdcf51 # v2.3.0
         with:
           delay: "1"
           retries: "10"
